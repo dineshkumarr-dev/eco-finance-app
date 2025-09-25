@@ -1,1 +1,1 @@
-{"sts":[{"expiry":1789917716.570677,"host":"8/RrMmQlCD2Gsp14wUCE1P8r7B2C5+yE0+g79IPyRsc=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1758381716.570683}],"version":2}
+{"sts":[{"expiry":1790152744.715855,"host":"gTGmHsy+RlBGiVTry0Wndk5oj+kW3MkMj/0CZA2AEEI=","mode":"force-https","sts_include_subdomains":false,"sts_observed":1758616744.715857},{"expiry":1790335887.003687,"host":"8/RrMmQlCD2Gsp14wUCE1P8r7B2C5+yE0+g79IPyRsc=","mode":"force-https","sts_include_subdomains":true,"sts_observed":1758799887.003694}],"version":2}

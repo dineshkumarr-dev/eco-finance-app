@@ -9,6 +9,8 @@ export 'package:get_it/get_it.dart';
 export 'package:dio/dio.dart';
 export 'package:flutter_bloc/flutter_bloc.dart';
 export 'package:equatable/equatable.dart';
+export 'package:fl_chart/fl_chart.dart';
+export 'package:percent_indicator/circular_percent_indicator.dart';
 
 // App-wide packages
 export 'package:eco_finance_app/config/app_config.dart';

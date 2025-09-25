@@ -1,12 +1,1 @@
-import 'package:flutter/widgets.dart';
-
-class DashboardPage extends StatelessWidget {
-  const DashboardPage({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: Text('Dashboard Page'),
-    );
-  }
-}
+export 'dashboard_page.dart';
