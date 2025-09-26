@@ -1,24 +1,5 @@
 import 'package:eco_finance_app/shared/core_imports.dart';
 
-// @immutable
-// class StockPriceModel {
-//   final String symbol;
-//   final double price;
-
-//   const StockPriceModel({required this.symbol, required this.price});
-
-//   factory StockPriceModel.fromJson(Map<String, dynamic> json) {
-//     final quote = json['Global Quote'];
-//     return StockPriceModel(
-//       symbol: quote['01. symbol'] as String,
-//       price: double.parse(quote['05. price']),
-//     );
-//   }
-
-//   StockEntity toEntity() =>
-//       StockEntity(symbol: symbol, price: price, esgScore: 0, co2Emission: 0);
-// }
-
 @immutable
 class StockPriceModel {
   final String symbol;

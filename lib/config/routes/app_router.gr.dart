@@ -25,3 +25,19 @@ class DashboardRoute extends PageRouteInfo<void> {
     },
   );
 }
+
+/// generated route for
+/// [StockSearchPage]
+class StockSearchRoute extends PageRouteInfo<void> {
+  const StockSearchRoute({List<PageRouteInfo>? children})
+    : super(StockSearchRoute.name, initialChildren: children);
+
+  static const String name = 'StockSearchRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const StockSearchPage();
+    },
+  );
+}

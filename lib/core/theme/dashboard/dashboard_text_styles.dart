@@ -36,4 +36,24 @@ abstract class DashboardTextStyles {
 
   static TextStyle changePercent({required Color color}) =>
       TextStyle(color: color);
+
+  static TextStyle stockSearch({required Color color}) =>
+      TextStyle(color: color, fontSize: 18.sp);
+
+  static TextStyle stockSymbol({required Color color}) =>
+      TextStyle(color: color, fontSize: 14.sp, fontWeight: FontWeight.w500);
+
+  static TextStyle stockName({required Color color}) =>
+      TextStyle(fontSize: 13.sp, color: color);
+
+  static final TextStyle selectedButton = TextStyle(fontSize: 16.sp);
+
+  static TextStyle stockPrice({required Color color}) =>
+      TextStyle(color: color, fontSize: 14.sp, fontWeight: FontWeight.w400);
+
+  static TextStyle stockEsgScore({required Color color}) =>
+      TextStyle(color: color, fontSize: 12.sp, fontWeight: FontWeight.w500);
+
+  static TextStyle stockSus({required Color color}) =>
+      TextStyle(color: color, fontSize: 12.sp, fontWeight: FontWeight.w500);
 }

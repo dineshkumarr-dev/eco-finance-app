@@ -64,21 +64,21 @@ class _PortfolioDetailsState extends State<PortfolioDetails> {
         SizedBox(height: 10.h),
         Row(
           children: [
-            Expanded(
-              child: PortfolioSummaryCard(
-                title: DashboardStrings.co2Impact,
-                value: widget.value,
-                icon: Icons.eco,
-                backgroundColor: AppColors.ecoGreenDark,
-                fixedHeight: maxHeight > 0 ? maxHeight : null,
-              ),
-            ),
-            SizedBox(width: 8.w),
+            // Expanded(
+            //   child: PortfolioSummaryCard(
+            //     title: DashboardStrings.co2Impact,
+            //     value: widget.totalCO2Impact,
+            //     icon: Icons.eco,
+            //     backgroundColor: AppColors.ecoGreenDark,
+            //     fixedHeight: maxHeight > 0 ? maxHeight : null,
+            //   ),
+            // ),
+            // SizedBox(width: 8.w),
             Expanded(
               child: PortfolioSummaryCard(
                 title: DashboardStrings.greenScore,
                 value: widget.greenScore,
-                backgroundColor: Theme.of(context).cardColor,
+                backgroundColor: AppColors.cardBackground,
                 progressPercent: widget.greenPercent,
                 fixedHeight: maxHeight > 0 ? maxHeight : null,
               ),

@@ -21,14 +21,11 @@ class MyPortfolio extends StatelessWidget {
             Spacer(),
             TextButton(
               style: TextButton.styleFrom(
-                backgroundColor: Theme.of(context).cardColor,
+                backgroundColor: AppColors.cardBackground,
                 padding: DashboardPaddings.addStockButton,
               ),
               onPressed: () {
-                // For testing
-                context.read<DashboardBloc>().add(
-                  const LoadDashboardData(['AAPL', 'TSLA', 'MSFT']),
-                );
+                context.router.push(StockSearchRoute());
               },
               child: Text(
                 DashboardStrings.addStock,
@@ -37,10 +34,25 @@ class MyPortfolio extends StatelessWidget {
                 ),
               ),
             ),
+            SizedBox(width: 4.w),
+            TextButton(
+              style: TextButton.styleFrom(
+                backgroundColor: AppColors.cardBackground,
+                padding: DashboardPaddings.addStockButton,
+              ),
+              onPressed: () {
+                context.read<DashboardBloc>().add(LoadPortfolioSymbols());
+              },
+              child: Text(
+                DashboardStrings.refresh,
+                style: DashboardTextStyles.addStock(
+                  color: Theme.of(context).colorScheme.onPrimary,
+                ),
+              ),
+            ),
           ],
         ),
         SizedBox(height: 8.h),
-
         Expanded(
           child: stocks.isEmpty
               ? Center(
@@ -56,6 +68,7 @@ class MyPortfolio extends StatelessWidget {
                   separatorBuilder: (_, _) => const SizedBox(height: 12),
                   itemBuilder: (context, index) {
                     final stock = stocks[index];
+
                     return StockListTile(
                       symbol: stock.symbol,
                       price: '\$${stock.price.toStringAsFixed(2)}',

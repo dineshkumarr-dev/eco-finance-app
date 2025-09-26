@@ -17,7 +17,6 @@ class MyApp extends StatelessWidget {
 
     return MultiBlocProvider(
       providers: [
-        // BlocProvider<DashboardBloc>(create: (_) => getIt<DashboardBloc>()),
         BlocProvider<DashboardBloc>.value(value: getIt<DashboardBloc>()),
       ],
       child: MaterialApp.router(

@@ -6,7 +6,7 @@ class GetCarbonFootprint {
 
   GetCarbonFootprint(this.repository);
 
-  Future<StockEntity> call(String symbol) async {
+  Future<StockEntity?> call(String symbol) async {
     return await repository.getCarbonFootprint(symbol);
   }
 }

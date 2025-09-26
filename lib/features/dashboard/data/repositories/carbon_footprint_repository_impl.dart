@@ -7,7 +7,7 @@ class CarbonFootprintRepositoryImpl implements CarbonFootprintRepository {
   CarbonFootprintRepositoryImpl(this.remoteDataSource);
 
   @override
-  Future<StockEntity> getCarbonFootprint(String symbol) async {
+  Future<StockEntity?> getCarbonFootprint(String symbol) async {
     final esgRating = await remoteDataSource.fetchEsgData(symbol);
 
     return StockEntity(

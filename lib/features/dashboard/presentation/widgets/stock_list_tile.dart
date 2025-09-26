@@ -23,6 +23,7 @@ class StockListTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final bool isNegativeChange = changePercent.startsWith('-');
     return Card(
+      color: AppColors.cardBackground,
       child: Padding(
         padding: DashboardPaddings.stockCard,
         child: Column(
@@ -30,10 +31,20 @@ class StockListTile extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(symbol),
+                Text(
+                  symbol,
+                  style: DashboardTextStyles.stockSymbol(
+                    color: Theme.of(context).colorScheme.onPrimary,
+                  ),
+                ),
                 Column(
                   children: [
-                    Text(price),
+                    Text(
+                      price,
+                      style: DashboardTextStyles.stockPrice(
+                        color: Theme.of(context).colorScheme.onPrimary,
+                      ),
+                    ),
                     Row(
                       children: [
                         Icon(
@@ -64,10 +75,27 @@ class StockListTile extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text('${DashboardStrings.egsScore} $esg'),
-                Text(
-                  '${DashboardStrings.sustainability} $sustainabilityRating',
-                ),
+                if (sustainabilityRating != DashboardStrings.na) ...[
+                  Text(
+                    '${DashboardStrings.egsScore} $esg',
+                    style: DashboardTextStyles.stockEsgScore(
+                      color: Theme.of(context).colorScheme.onSurface,
+                    ),
+                  ),
+                  Text(
+                    '${DashboardStrings.sustainability} $sustainabilityRating',
+                    style: DashboardTextStyles.stockSus(
+                      color: Theme.of(context).colorScheme.onSurface,
+                    ),
+                  ),
+                ] else ...[
+                  Text(
+                    DashboardStrings.noEsg,
+                    style: DashboardTextStyles.stockEsgScore(
+                      color: Theme.of(context).colorScheme.onSurface,
+                    ),
+                  ),
+                ],
               ],
             ),
           ],

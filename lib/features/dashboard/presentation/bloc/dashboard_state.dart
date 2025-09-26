@@ -25,7 +25,21 @@ class DashboardLoaded extends DashboardState {
   });
 
   @override
-  List<Object> get props => [totalPortfolioValue ,totalCO2Impact, greenScore, stocks];
+  List<Object> get props => [
+    totalPortfolioValue,
+    totalCO2Impact,
+    greenScore,
+    stocks,
+  ];
+}
+
+class DashboardSearchResults extends DashboardState {
+  final List<StockSearchResultEntity> searchResults;
+
+  const DashboardSearchResults(this.searchResults);
+
+  @override
+  List<Object> get props => [searchResults];
 }
 
 class DashboardError extends DashboardState {
